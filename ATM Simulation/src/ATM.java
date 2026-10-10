@@ -1,3 +1,4 @@
+//code start
 public class ATM {
     private double balance;
     private int pin;
